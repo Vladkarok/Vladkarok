@@ -32,7 +32,6 @@ I use Omarchy (Arch Linux with Hyprland) every day. OSKar and omabump are in the
 
 - [OSKar](https://github.com/Vladkarok/oskar) is a mouse-driven on-screen keyboard that follows the active keyboard layout. I define its features and interaction, and agents implemented the Rust helper and QML interface. I test it in daily use.
 - [omabump](https://github.com/Vladkarok/omabump) shows the installed and newest versions of AI apps and coding-agent CLIs. It installs an update from Omarchy's signed package without a full system update.
-- [omavent](https://github.com/Vladkarok/omavent) shows fan speed and CPU temperature. Fan control on Lenovo laptops needs the kernel patches above.
 - [skills](https://github.com/Vladkarok/skills) has `cross-review`, a skill for code and plan review by several AI models.
 - [wine-thumbs](https://github.com/Vladkarok/wine-thumbs) has the patch series that adds image thumbnails to Wine's file dialog, rebased onto each GE-Proton release.
 - [omarchy-fixes](https://github.com/Vladkarok/omarchy-fixes) has fixes for my laptop, including a local pacman repo for patched packages.
